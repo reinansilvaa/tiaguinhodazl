@@ -1,0 +1,130 @@
+@charset "UTF-8";
+
+:root {
+    --cor1: #2C3532;
+    --cor2: #0F6466;
+    --cor3: #D8B08C;
+    --cor4: #FFCB9A;
+    --cor5: #D2E8E3;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: var(--cor1);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 100vw;
+    height: 110px;
+}
+
+header h1 {
+    padding: 10px;
+    margin-bottom: 10px;
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.596);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+}
+
+header a {
+    background-color: var(--cor2);
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+a:hover {
+    background-color: #189597;
+    color: var(--cor1);
+}
+
+#container {
+    background-color: var(--cor4);
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.art h1 {
+    padding: 20px;
+}
+
+.art h2 {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.art p {
+    text-align: justify;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#contact-form input {
+    padding: 2px;
+    margin: 5px;
+}
+
+#contact-form #message {
+    margin: 5px;
+}
+
+#contact-form button {
+    background-color: var(--cor2);
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #189597;
+    color: var(--cor1);
+}
+
+#area {
+    background-color: var(--cor5);
+    padding: 40px;
+    margin: 20px;
+    cursor: pointer;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.473);
+}
+
+#area:hover {
+    background-color: #B7DBD8;
+}
+
+footer {
+    background-color: var(--cor1);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
